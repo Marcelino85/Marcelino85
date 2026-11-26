@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o Marcelino Albuquerque 👋</h1>
 
 <p align="center">
-  <b>Desenvolvedor FullStack | React | Node.js | AWS | TypeScript</b> <br>
+  <b>Desenvolvedor FullStack Júnior | Cloud Computing (AWS) | Análise e Desenvolvimento de Sistemas</b> <br>
   Apaixonado por tecnologia, cloud e desenvolvimento de soluções modernas e escaláveis.
 </p>
 
@@ -17,7 +17,7 @@ Sou um Desenvolvedor FullStack com sólida experiência na construção de aplic
 - ☁️ Computação em Nuvem com **AWS (re/Start + Cloud Practitioner)**, **Vercel** e **Netlify**
 - 🔄 Metodologias Ágeis (**Scrum/Kanban**), Git, GitHub, Figma e Trello
 
-💡 Estou em constante evolução e atualmente curso **Cloud Developer pela Escola da Nuvem**, com foco em aplicações cloud-native, DevOps e boas práticas de deploy na AWS.
+💡 Estou em constante evolução, com foco em aplicações cloud, boas práticas de deploy na AWS, Suporte Técnico e Análise de Processos — ERP Sankhya, Contact Center com Amazon Connect construindo fluxos de contato em nuvem, roteamento inteligente e integração com bots conversacionais e funções Lambda.
 
 ---
 
@@ -43,9 +43,9 @@ Sou um Desenvolvedor FullStack com sólida experiência na construção de aplic
 
 | Projeto | Descrição | Tecnologias |
 |--------|------------|-------------|
-| 📚 [Plataforma de Livros](https://github.com/Marcelino85/Projeto-Livros) | Sistema completo para cadastro e leitura de livros em PDF, com autenticação e painel de controle. | React, Node.js, MySQL, JWT, AWS |
-| 🔐 [Sistema de Login JWT](https://github.com/Marcelino85/Auth-JWT) | API de autenticação segura com JWT e OAuth2. | Node.js, Express, MongoDB |
-| 🌐 [Portfólio Profissional](https://marcelino85.github.io/Portfolio-Profissional/) | Meu portfólio com projetos, experiências e currículo. | HTML5, CSS3, JavaScript, GitHub Pages |
+| 📚 [Plataforma de Livros](https://codebookrecomend.netlify.app/) | Aplicação Full Stack desenvolvida para facilitar o gerenciamento, a organização e a leitura de livros digitais em PDF. | React, Node.js, MySQL, JWT, AWS |
+| 🔐 [Sistema de Gerenciamento de Fotos](https://github.com/Marcelino85/cloudgallery) | Aplicação Full Stack para gerenciamento de fotos e álbuns na nuvem, estruturada com separação clara entre camada de apresentação, API REST e persistência relacional. API de autenticação segura com JWT e OAuth2. | React, Node.js, Express, PostgreSQL |
+| 🌐 [Portfólio Profissional](https://marcelinoalbuquerque.netlify.app/#sobre) | Meu portfólio com projetos, experiências e currículo. | HTML5, CSS3, JavaScript, React, Netlify |
 
 ---
 
@@ -57,6 +57,7 @@ Sou um Desenvolvedor FullStack com sólida experiência na construção de aplic
 - ✅ **AWS Cloud Architect – Escola da Nuvem | 2025**
 - ✅ **AWS Cloud Architect – Udemy | 2026**
 - ✅ **FullStack Developer – Startse Tech Academy**
+- ✅ **AWS Amazon Connect – AWS**
 
 ---
 
@@ -65,7 +66,7 @@ Sou um Desenvolvedor FullStack com sólida experiência na construção de aplic
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/marcelino-albuquerque-developer/)
 [![Email](https://img.shields.io/badge/-Email-red?style=flat-square&logo=gmail&logoColor=white)](mailto:marcelinoalbuquerque045@gmail.com)
 [![Portfólio](https://img.shields.io/badge/-Portfólio-000?style=flat-square&logo=vercel)](https://marcelino85.github.io/Portfolio-Profissional/)
-[![GitHub](https://img.shields.io/badge/-GitHub-black?style=flat-square&logo=github)](https://github.com/Marcelino85)
+[![GitHub](https://img.shields.io/badge/-GitHub-black?style=flat-square&logo=github)]([https://github.com/Marcelino85](https://marcelinoalbuquerque.netlify.app/))
 
 ---
 
